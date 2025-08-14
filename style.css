@@ -1,0 +1,321 @@
+body{
+    font-family: "Inter", sans-serif;
+}
+.main{
+    font-family: sans-serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+.main-outer{
+    display: flex;
+    justify-content: space-around;
+    width: 67%;
+    align-items: center;
+}
+.main-search{
+    align-items: center;
+    display: flex;
+}
+.main-search img{
+    background-color:rgba(227, 238, 247, 0.719);
+    padding: 10px 10px;
+    border-radius: 8px 0 0 8px;
+}
+.main-search input{
+    box-sizing: border-box;
+    background-color: rgba(227, 238, 247, 0.719);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 10px;
+    font-size: 17px;
+    border: none ;
+    outline: none;
+}
+.nav{
+    padding: 20px 15px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+.main-left{
+    display: flex;
+    justify-content: space-around;
+    width: 33%;
+    align-items: center;
+}
+.cart{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+.cart img{
+    margin-right: 10px;
+    margin-left: 5px;
+}
+.main-icon{
+    height: 25px;
+}
+.main-search input, .main-search img{
+    display:block
+}
+.container{
+    background-color: rgba(217, 222, 224, 0.548);
+    margin-top: 75px;
+    padding: 7px 10px;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    
+}
+.inner-main-2{
+    background-color: white;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 160px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.pro{
+    text-align: center;
+}
+.pro h2{
+    margin: 7px 0;
+}
+.top{
+    background-color: white;
+    padding: 40px;
+}
+.top-1{
+    margin-top: 1%;
+    background-color: white;
+    padding: 20px 40px;
+}
+
+.top-2{
+    margin-top: 1%;
+    margin-bottom: 1%;
+    background-color: white;
+    padding: 20px 40px;
+}
+.top-of{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.jean{
+    text-align: center;
+}
+.jean h1{
+    margin:10px 0 ;
+}
+.jean h3{
+    font-weight: bold;
+    font-size: 14px;
+}
+.jean img{
+    height: 155px;
+    width: 160px;
+    transition: 0.3s;
+}
+
+.jean-1{
+    text-align: center;
+}
+.jean-1 h1{
+    margin:10px 0 ;
+}
+.jean-1 h3{
+    font-weight: bold;
+    font-size: 14px;
+}
+.jean-1 img{
+    height: 155px;
+    width: 160px;
+    transition: 0.3s;
+}
+.jean-1 img:hover{
+    transform: scale(1.1);
+}
+.left-air img{
+    height:370px;
+    margin-left: 10px;
+}
+.main-top{
+    display: flex;
+    align-items: center;
+    margin-top: -25px;
+}
+.jean img:hover{
+    transform: scale(1.1);
+}
+.trouser{
+    padding: 30px 10px;
+}
+.bx-wrapper{
+    box-shadow:0 0 white !important;
+}
+.content{
+    background-color: rgba(206, 216, 224, 0.589);
+    padding: 60px 35px 20px 35px;
+    font-family: sans-serif;
+}
+.ad{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+.ad img{
+    height: 275px;
+}
+.summer{
+    margin-top: 1%;
+    display: flex;
+    justify-content: space-between;
+}
+.fashion{
+    padding: 20px 15px;
+    background-color: white;
+    width: 31%;
+}
+.sum-fas{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sum-fas h1{
+    font-size: 21px;
+    font-weight: bold;
+}
+.sum-fas i{
+    font-size: 25px;
+    color: blue;
+}
+.inner-shoe{
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-around;
+}
+.shoe-1{
+    padding: 20px 25px;
+}
+.shoe-1 img{
+    height: 180px;
+    transition: 0.2s;
+}
+.shoe-1 h1{
+    font-size: 15px;
+    margin: 10px 0;
+}
+.shoe-1 h3{
+    font-size: 16px;
+    font-weight: bold;
+    color: green ;
+}
+.shoe-1{
+    border: 1px solid rgba(221, 215, 215, 0.603);
+    border-radius: 4px;
+}
+.outer-shoes{
+    margin-top: 20px;
+}
+.flight img{
+    height: 337px;
+    margin: 1% 0;
+}
+.ad-1{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    margin: 1% 0;
+}
+.ad-1 img{
+    height: 275px;
+}
+.ad-9{
+    margin-bottom: 50px;
+}
+.brand h1{
+    font-weight: 600;
+    color: rgba(66, 65, 65, 0.678);
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+.brand p{
+    font-family: sans-serif;
+    font-size: 12px;
+    color: rgba(66, 65, 65, 0.616);
+    line-height: 17px;
+    margin-bottom: 15px;
+}
+footer{
+    background-color: rgb(29, 28, 28);
+}
+.main-foot{
+    font-family: sans-serif;
+    padding: 40px 0 30px 60px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(95, 92, 92);
+}
+.abo{
+    color: grey;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+.abo-1{
+    color: grey;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin: 20px 0;
+}
+.left-foot{
+    display: flex;
+    justify-content: space-between;
+    width: 55%;
+    border-right: 1px solid rgb(95, 92, 92);
+    padding-right: 100px;
+    height: 250px;
+}
+.inner-foot ul{
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 18px;
+}
+.right-foot{
+    display: flex;
+    justify-content: space-around;
+    width: 45%;
+}
+.inner-foot a{
+    text-decoration: none;
+}
+.inner-foot i{
+    margin: 0 10px;
+    font-size: 20px;
+}
+.bottom-foot{
+    display: flex;
+    justify-content: space-around;
+    padding: 25px 60px;
+}
+.bottom-foot h1{
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+}
+.gift{
+    margin-right: 10px;
+    height: 13px;
+}
+.abcd:hover{
+    text-decoration: underline;
+}
